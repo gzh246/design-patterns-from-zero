@@ -114,7 +114,8 @@ mvn -pl 05-refactor-katas test -Pverify-starter
 本仓库聚焦**事故复现、可运行代码、测试验证与结构图**；每次事故背后完整的排查故事与工位日常，均连载于个人公众号：
 
 - **公众号**：**`我爱吃薯条111`**
-- **主线 35 篇（`#01`–`#28下`）已全部收录在线原文直达链接**，精选入口：
+- **全系列连续阅读合集（一键从 `#01` 追到 `#28下`）**：[📖 点击进入公众号《从零吃透设计模式》合集](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzE5MTAzMTQxNw==&action=getalbum&album_id=4517394922957864966#wechat_redirect)
+- **精选单篇直达**：
   - [`#01 | 开篇：为什么你写的代码总是改不动？`](https://mp.weixin.qq.com/s/euMaK763fUUHYIzTPtRXHg)
   - [`#02 | 七大设计原则（线上合订版）`](https://mp.weixin.qq.com/s/8hfngOQGpiIwJEb317LvMA)
   - [`#27上 | 约束决定模式`](https://mp.weixin.qq.com/s/onAMIsADu__-pNjwIV65fQ) · [`#27下 | 决策四步法`](https://mp.weixin.qq.com/s/dqfcKovozsMO53kSlrXW8A)
