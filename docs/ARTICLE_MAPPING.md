@@ -17,9 +17,8 @@
    - 本仓库严格以实际成稿与发布编号为准：`p09_decorator` 对应 `#09`（Ch.7），`p10_proxy` 对应 `#10`（Ch.8）。
 
 3. **发布状态说明**：
-   - `#01`、`#02` 已收录线上群发 URL；
-   - `#03上`–`#28下`（共 33 篇）已在公众号后台完成群发（`published`，线上 URL 待按需回填）；
-   - `番外1`–`番外6`（共 7 篇）已全部进入公众号草稿箱（`draft_created`）。
+   - `#01`–`#28下`（共 35 篇主线正文）均已群发上线，下表已全部收录公众号永久原文直达链接；
+   - `番外1`–`番外6`（共 7 篇）已备稿就绪，将随公众号推送进度陆续补齐直达链接。
 
 ---
 
@@ -30,39 +29,39 @@
 | `#01` | `01-开篇-为什么你写的代码总是改不动.md` | 开篇：1600行400行方法47个if-else支付模块痛点 | Published ([阅读原文](https://mp.weixin.qq.com/s/euMaK763fUUHYIzTPtRXHg)) | Ch.1 | `00-design-principles` (`p01_opening`) |
 | `#02` (上) | `02-七大设计原则-上.md` | 七大原则：SRP / OCP / DIP / ISP | Published 合订 ([阅读原文](https://mp.weixin.qq.com/s/8hfngOQGpiIwJEb317LvMA)) | Ch.1 | `00-design-principles` (`p02_principles.srp_ocp_dip_isp`) |
 | `#02` (下) | `02-七大设计原则-下.md` | 七大原则：LSP(膨胀券资损-20元) / LoD / CARP | Published 合订 ([阅读原文](https://mp.weixin.qq.com/s/8hfngOQGpiIwJEb317LvMA)) | Ch.1 | `00-design-principles` (`p02_principles.lsp_lod_carp`) |
-| `#03上` | `03-单例模式-上.md` | 单例：半夜连接池被打挂（懒汉/加锁/DCL+volatile/内部类/饿汉） | Published (待补URL) | 补充（书中缺失） | `01-creational` (`p03_singleton`) |
-| `#03下` | `03-单例模式-下.md` | 单例：反射/序列化后门、枚举单例与状态坑 | Published (待补URL) | 补充（书中缺失） | `01-creational` (`p03_singleton`) |
-| `#04上` | `04-工厂模式-上-简单工厂.md` | 简单工厂：上线数字人民币漏改创建分支 | Published (待补URL) | Ch.5 | `01-creational` (`p04a_simple_factory`) |
-| `#04下` | `04-工厂模式-下-工厂方法.md` | 工厂方法：当简单工厂撞上开闭原则 | Published (待补URL) | Ch.5 | `01-creational` (`p04b_factory_method`) |
-| `#05` | `05-抽象工厂.md` | 抽象工厂：深色/浅色主题组件成套防混搭 | Published (待补URL) | 补充（书中缺失） | `01-creational` (`p05_abstract_factory`) |
-| `#06` | `06-建造者模式.md` | 建造者：16参数Order构造函数传反致超卖 | Published (待补URL) | Ch.8 | `01-creational` (`p06_builder`) |
-| `#07` | `07-原型模式.md` | 原型：大促优惠券浅拷贝共享列表坑 vs 深拷贝 | Published (待补URL) | Ch.8 | `01-creational` (`p07_prototype`) |
-| `#08` | `08-适配器模式.md` | 适配器：对接顺心达物流SDK (`SunxindaClient`) | Published (待补URL) | Ch.2 | `02-structural` (`p08_adapter`) |
-| `#09` | `09-装饰器模式.md` | 装饰器：短信/邮件/推送通知类爆炸 vs 自由叠加 | Published (待补URL) | Ch.7（顺序由09→10调优） | `02-structural` (`p09_decorator`) |
-| `#10上` | `10-代理模式-上-静态代理.md` | 静态代理：订单服务权限校验与审计看门人 | Published (待补URL) | Ch.8（顺序由09→10调优） | `02-structural` (`p10_proxy`) |
-| `#10下` | `10-代理模式-下-动态代理.md` | 动态代理：JDK `InvocationHandler` 一份门卫套所有 | Published (待补URL) | Ch.8 | `02-structural` (`p10_proxy`) |
-| `#11` | `11-门面模式.md` | 门面：`OrderFacade` 收口库存/支付/物流/积分 | Published (待补URL) | Ch.5 | `02-structural` (`p11_facade`) |
-| `#12` | `12-桥接模式.md` | 桥接：支付模式(即时/分期/预授权)×渠道(支付宝/微信)乘法变加法 | Published (待补URL) | Ch.2 | `02-structural` (`p12_bridge`) |
-| `#13` | `13-组合模式.md` | 组合：商品分类树 `CatalogNode` (`Category` & `Product`) | Published (待补URL) | Ch.3 | `02-structural` (`p13_composite`) |
-| `#14` | `14-享元模式.md` | 享元：海量订单地图图标 `MarkerIcon` 共享防OOM | Published (待补URL) | Ch.5 | `02-structural` (`p14_flyweight`) |
-| `#15` | `15-策略模式.md` | 策略：运费计算/支付方式告别一屏幕 `if-else` | Published (待补URL) | Ch.5 | `03-behavioral` (`p15_strategy`) |
-| `#16` | `16-模板方法模式.md` | 模板方法：`AbstractPayService` 统一支付骨架 | Published (待补URL) | Ch.10 | `03-behavioral` (`p16_template_method`) |
-| `#17` | `17-观察者模式.md` | 观察者：支付成功事件广播（扣库存/发通知/加积分） | Published (待补URL) | Ch.4 | `03-behavioral` (`p17_observer`) |
-| `#18` | `18-责任链模式.md` | 责任链：提交订单5道关(`OrderHandler`) + 4架构辨析 | Published (待补URL) | Ch.6 | `03-behavioral` (`p18_chain`) & `04-synthesis-labs` |
-| `#19` | `19-命令模式.md` | 命令：批量改价99误填9.9一键撤销(`UpdatePriceCommand`) | Published (待补URL) | Ch.4 | `03-behavioral` (`p19_command`) |
-| `#20` | `20-状态模式.md` | 状态：未支付订单误发货 & `"己支付"` 字符串错别字 | Published (待补URL) | Ch.4 | `03-behavioral` (`p20_state`) |
-| `#21` | `21-策略vs状态.md` | 策略 vs 状态：双胞胎辨析 | Published (待补URL) | 补充（书中无） | `04-synthesis-labs` (`lab01_strategy_vs_state`) |
-| `#22` | `22-迭代器模式.md` | 迭代器：数组/List/树形分类三套遍历漏递归少算4000商品 | Published (待补URL) | Ch.11 | `03-behavioral` (`p22_iterator`) |
-| `#23` | `23-中介者模式.md` | 中介者：下单页选券带崩积分与提交按钮网状耦合 | Published (待补URL) | Ch.9 | `03-behavioral` (`p23_mediator`) |
-| `#24上` | `24-访问者模式-上.md` | 访问者(上)：实物/虚拟/服务商品双重分派加操作 | Published (待补URL) | Ch.3 | `03-behavioral` (`p24_visitor`) |
-| `#24下` | `24-访问者模式-下.md` | 访问者(下)：文件系统复盘与“加操作易/加类型难”权衡 | Published (待补URL) | Ch.3 | `03-behavioral` (`p24_visitor`) |
-| `#25` | `25-备忘录模式.md` | 备忘录：大促活动配置 `ActivityConfig` 后悔药快照 | Published (待补URL) | 补充（书中缺失） | `03-behavioral` (`p25_memento`) |
-| `#26上` | `26-四个包一层的模式对比-上.md` | 四个“包一层”辨析(识别层)：适配器/装饰器/代理/门面 | Published (待补URL) | 综合升华 | `04-synthesis-labs` (`lab02_four_wrappers`) |
-| `#26下` | `26-四个包一层的模式对比-下.md` | 四个“包一层”辨析(实战层)：嵌套组合与抉择 | Published (待补URL) | 综合升华 | `04-synthesis-labs` (`lab02_four_wrappers`) |
-| `#27上` | `27-同一需求多种解-上.md` | 约束决定模式：同起点场景随约束变化拆出4种架构 | Published (待补URL) | 综合升华 | `04-synthesis-labs` (`lab03_constraint_architectures`) |
-| `#27下` | `27-同一需求多种解-下.md` | 决策四步流程与复合需求推演 | Published (待补URL) | 综合升华 | `04-synthesis-labs` (`lab03_constraint_architectures`) |
-| `#28上` | `28-隔离变化-上.md` | 23种模式本质：隔离变化（创建型/结构型串讲） | Published (待补URL) | 综合升华 | [`CHEATSHEET_23.md`](CHEATSHEET_23.md) & [`README.md`](../README.md) |
-| `#28下` | `28-隔离变化-下.md` | 隔离变化（行为型串讲）+ 抽象与组合两招收官 | Published (待补URL) | 综合升华 | [`CHEATSHEET_23.md`](CHEATSHEET_23.md) & [`README.md`](../README.md) |
+| `#03上` | `03-单例模式-上.md` | 单例：半夜连接池被打挂（懒汉/加锁/DCL+volatile/内部类/饿汉） | Published ([阅读原文](https://mp.weixin.qq.com/s/0tdN-lUf1HgiphClEl-CNQ)) | 补充（书中缺失） | `01-creational` (`p03_singleton`) |
+| `#03下` | `03-单例模式-下.md` | 单例：反射/序列化后门、枚举单例与状态坑 | Published ([阅读原文](https://mp.weixin.qq.com/s/BuYiizDAIqqP0YgVlTiLnQ)) | 补充（书中缺失） | `01-creational` (`p03_singleton`) |
+| `#04上` | `04-工厂模式-上-简单工厂.md` | 简单工厂：上线数字人民币漏改创建分支 | Published ([阅读原文](https://mp.weixin.qq.com/s/ZDjqFXZy0AszMrMPDqmekg)) | Ch.5 | `01-creational` (`p04a_simple_factory`) |
+| `#04下` | `04-工厂模式-下-工厂方法.md` | 工厂方法：当简单工厂撞上开闭原则 | Published ([阅读原文](https://mp.weixin.qq.com/s/a4ePNuNq3PfZ7Nebaz2jow)) | Ch.5 | `01-creational` (`p04b_factory_method`) |
+| `#05` | `05-抽象工厂.md` | 抽象工厂：深色/浅色主题组件成套防混搭 | Published ([阅读原文](https://mp.weixin.qq.com/s/bDh5acNiH-CUPFPEgySpJg)) | 补充（书中缺失） | `01-creational` (`p05_abstract_factory`) |
+| `#06` | `06-建造者模式.md` | 建造者：16参数Order构造函数传反致超卖 | Published ([阅读原文](https://mp.weixin.qq.com/s/zUdHjpWFvctCPRrus5C2WQ)) | Ch.8 | `01-creational` (`p06_builder`) |
+| `#07` | `07-原型模式.md` | 原型：大促优惠券浅拷贝共享列表坑 vs 深拷贝 | Published ([阅读原文](https://mp.weixin.qq.com/s/1_LExXBY1pJ6tjk4ZvEPyg)) | Ch.8 | `01-creational` (`p07_prototype`) |
+| `#08` | `08-适配器模式.md` | 适配器：对接顺心达物流SDK (`SunxindaClient`) | Published ([阅读原文](https://mp.weixin.qq.com/s/TD7ga1dyGmaqbq-B7NGQ8Q)) | Ch.2 | `02-structural` (`p08_adapter`) |
+| `#09` | `09-装饰器模式.md` | 装饰器：短信/邮件/推送通知类爆炸 vs 自由叠加 | Published ([阅读原文](https://mp.weixin.qq.com/s/0PmCmHqFVuTR-QoSjuD2Vw)) | Ch.7（顺序由09→10调优） | `02-structural` (`p09_decorator`) |
+| `#10上` | `10-代理模式-上-静态代理.md` | 静态代理：订单服务权限校验与审计看门人 | Published ([阅读原文](https://mp.weixin.qq.com/s/sawfdBcevoSFz4OEaKTaeQ)) | Ch.8（顺序由09→10调优） | `02-structural` (`p10_proxy`) |
+| `#10下` | `10-代理模式-下-动态代理.md` | 动态代理：JDK `InvocationHandler` 一份门卫套所有 | Published ([阅读原文](https://mp.weixin.qq.com/s/CBKAnF_bW__194ikG6LlIg)) | Ch.8 | `02-structural` (`p10_proxy`) |
+| `#11` | `11-门面模式.md` | 门面：`OrderFacade` 收口库存/支付/物流/积分 | Published ([阅读原文](https://mp.weixin.qq.com/s/N4-vJMZ6b3gsQPxByIBKOA)) | Ch.5 | `02-structural` (`p11_facade`) |
+| `#12` | `12-桥接模式.md` | 桥接：支付模式(即时/分期/预授权)×渠道(支付宝/微信)乘法变加法 | Published ([阅读原文](https://mp.weixin.qq.com/s/5-uNJuUwO6wkohe2wb_scQ)) | Ch.2 | `02-structural` (`p12_bridge`) |
+| `#13` | `13-组合模式.md` | 组合：商品分类树 `CatalogNode` (`Category` & `Product`) | Published ([阅读原文](https://mp.weixin.qq.com/s/8ZT8vaIpHaA-zMrzSDAnvw)) | Ch.3 | `02-structural` (`p13_composite`) |
+| `#14` | `14-享元模式.md` | 享元：海量订单地图图标 `MarkerIcon` 共享防OOM | Published ([阅读原文](https://mp.weixin.qq.com/s/6tBK2LLbhfr5JtfQfzDYRw)) | Ch.5 | `02-structural` (`p14_flyweight`) |
+| `#15` | `15-策略模式.md` | 策略：运费计算/支付方式告别一屏幕 `if-else` | Published ([阅读原文](https://mp.weixin.qq.com/s/ybTk7kKT8P76hOndfKkx8w)) | Ch.5 | `03-behavioral` (`p15_strategy`) |
+| `#16` | `16-模板方法模式.md` | 模板方法：`AbstractPayService` 统一支付骨架 | Published ([阅读原文](https://mp.weixin.qq.com/s/3bkl7Cr0W2mWMidhVbaxew)) | Ch.10 | `03-behavioral` (`p16_template_method`) |
+| `#17` | `17-观察者模式.md` | 观察者：支付成功事件广播（扣库存/发通知/加积分） | Published ([阅读原文](https://mp.weixin.qq.com/s/Ebb_dpOxa-rpziOdIg3UyA)) | Ch.4 | `03-behavioral` (`p17_observer`) |
+| `#18` | `18-责任链模式.md` | 责任链：提交订单5道关(`OrderHandler`) + 4架构辨析 | Published ([阅读原文](https://mp.weixin.qq.com/s/9PXleMlcV6MzvjXDKROPLg)) | Ch.6 | `03-behavioral` (`p18_chain`) & `04-synthesis-labs` |
+| `#19` | `19-命令模式.md` | 命令：批量改价99误填9.9一键撤销(`UpdatePriceCommand`) | Published ([阅读原文](https://mp.weixin.qq.com/s/fW7uPXuf9zSydyvMgy_oag)) | Ch.4 | `03-behavioral` (`p19_command`) |
+| `#20` | `20-状态模式.md` | 状态：未支付订单误发货 & `"己支付"` 字符串错别字 | Published ([阅读原文](https://mp.weixin.qq.com/s/uETq1emFHPtufL9nGIE4Ew)) | Ch.4 | `03-behavioral` (`p20_state`) |
+| `#21` | `21-策略vs状态.md` | 策略 vs 状态：双胞胎辨析 | Published ([阅读原文](https://mp.weixin.qq.com/s/PU8bxm3Tn2O-azrYWxBz8A)) | 补充（书中无） | `04-synthesis-labs` (`lab01_strategy_vs_state`) |
+| `#22` | `22-迭代器模式.md` | 迭代器：数组/List/树形分类三套遍历漏递归少算4000商品 | Published ([阅读原文](https://mp.weixin.qq.com/s/pDb1UujztmDcRBaaITkpGA)) | Ch.11 | `03-behavioral` (`p22_iterator`) |
+| `#23` | `23-中介者模式.md` | 中介者：下单页选券带崩积分与提交按钮网状耦合 | Published ([阅读原文](https://mp.weixin.qq.com/s/aJsgBml1tVWXqDHS1yOOIQ)) | Ch.9 | `03-behavioral` (`p23_mediator`) |
+| `#24上` | `24-访问者模式-上.md` | 访问者(上)：实物/虚拟/服务商品双重分派加操作 | Published ([阅读原文](https://mp.weixin.qq.com/s/imVY9BmriroqFqj6O0JLhg)) | Ch.3 | `03-behavioral` (`p24_visitor`) |
+| `#24下` | `24-访问者模式-下.md` | 访问者(下)：文件系统复盘与“加操作易/加类型难”权衡 | Published ([阅读原文](https://mp.weixin.qq.com/s/gEaImvAzTJqzHHJcp102BQ)) | Ch.3 | `03-behavioral` (`p24_visitor`) |
+| `#25` | `25-备忘录模式.md` | 备忘录：大促活动配置 `ActivityConfig` 后悔药快照 | Published ([阅读原文](https://mp.weixin.qq.com/s/UWSQz4VPdii25UYCAptOlg)) | 补充（书中缺失） | `03-behavioral` (`p25_memento`) |
+| `#26上` | `26-四个包一层的模式对比-上.md` | 四个“包一层”辨析(识别层)：适配器/装饰器/代理/门面 | Published ([阅读原文](https://mp.weixin.qq.com/s/YWPR1uBLY9amlsC5gTpB7Q)) | 综合升华 | `04-synthesis-labs` (`lab02_four_wrappers`) |
+| `#26下` | `26-四个包一层的模式对比-下.md` | 四个“包一层”辨析(实战层)：嵌套组合与抉择 | Published ([阅读原文](https://mp.weixin.qq.com/s/1y_HRRzOvYGpzD97FpO8aw)) | 综合升华 | `04-synthesis-labs` (`lab02_four_wrappers`) |
+| `#27上` | `27-同一需求多种解-上.md` | 约束决定模式：同起点场景随约束变化拆出4种架构 | Published ([阅读原文](https://mp.weixin.qq.com/s/onAMIsADu__-pNjwIV65fQ)) | 综合升华 | `04-synthesis-labs` (`lab03_constraint_architectures`) |
+| `#27下` | `27-同一需求多种解-下.md` | 决策四步流程与复合需求推演 | Published ([阅读原文](https://mp.weixin.qq.com/s/dqfcKovozsMO53kSlrXW8A)) | 综合升华 | `04-synthesis-labs` (`lab03_constraint_architectures`) |
+| `#28上` | `28-隔离变化-上.md` | 23种模式本质：隔离变化（创建型/结构型串讲） | Published ([阅读原文](https://mp.weixin.qq.com/s/7KN_Hs-wBtyihuQmYH36uA)) | 综合升华 | [`CHEATSHEET_23.md`](CHEATSHEET_23.md) & [`README.md`](../README.md) |
+| `#28下` | `28-隔离变化-下.md` | 隔离变化（行为型串讲）+ 抽象与组合两招收官 | Published ([阅读原文](https://mp.weixin.qq.com/s/In3hjKZVwF8TmEf5spl6VA)) | 综合升华 | [`CHEATSHEET_23.md`](CHEATSHEET_23.md) & [`README.md`](../README.md) |
 | `番外1` | `番外1-解释器模式.md` | 解释器：优惠券规则 DSL AST 与劝退边界 | Draft Created | 补全第23种 | `03-behavioral` (`p29_interpreter`) |
 | `番外2` | `番外2-Spring源码里的设计模式.md` | Spring 源码里的设计模式全景映射 | Draft Created | 实战扩展 | 本文档第 3 节 |
 | `番外3` | `番外3-过度设计的信号.md` | 过度设计的 8 个信号（30行硬拆150行反例） | Draft Created | 反面收束 | `04-synthesis-labs` (`lab04_overengineering`) |

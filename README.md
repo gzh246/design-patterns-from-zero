@@ -114,9 +114,11 @@ mvn -pl 05-refactor-katas test -Pverify-starter
 本仓库聚焦**事故复现、可运行代码、测试验证与结构图**；每次事故背后完整的排查故事与工位日常，均连载于个人公众号：
 
 - **公众号**：**`我爱吃薯条111`**
-- **已记录在线直达**：
+- **主线 35 篇（`#01`–`#28下`）已全部收录在线原文直达链接**，精选入口：
   - [`#01 | 开篇：为什么你写的代码总是改不动？`](https://mp.weixin.qq.com/s/euMaK763fUUHYIzTPtRXHg)
   - [`#02 | 七大设计原则（线上合订版）`](https://mp.weixin.qq.com/s/8hfngOQGpiIwJEb317LvMA)
-- 其余 `#03上`–`#28下` 及 `番外1`–`番外6` 详见 [全系列篇目索引](docs/ARTICLE_MAPPING.md)。
+  - [`#27上 | 约束决定模式`](https://mp.weixin.qq.com/s/onAMIsADu__-pNjwIV65fQ) · [`#27下 | 决策四步法`](https://mp.weixin.qq.com/s/dqfcKovozsMO53kSlrXW8A)
+  - [`#28上 | 隔离变化`](https://mp.weixin.qq.com/s/7KN_Hs-wBtyihuQmYH36uA) · [`#28下 | 系列告别`](https://mp.weixin.qq.com/s/In3hjKZVwF8TmEf5spl6VA)
+- 全部 35 篇直达链接及 `番外1`–`番外6` 目录详见 [全系列篇目索引](docs/ARTICLE_MAPPING.md)（各模式目录下的 `README.md` 文末也均已附上对应原文直达链接）。
 
 欢迎在微信搜索关注 **「我爱吃薯条111」**，把故事和代码对照着看，效果翻倍。

@@ -55,7 +55,7 @@ classDiagram
 ## 5. 完整故事与老陈对话入口
 
 想看“穿衣服叠毛衣外套雨衣”的类比与 Java I/O 流（`BufferedInputStream(GZIPInputStream(...))`）源码对照，请阅读公众号 **「我爱吃薯条111」** 系列文章：  
-→ **`#09 | 装饰器模式：不动原代码，给对象层层加料`**（见 [全系列篇目索引](../../../../../../../../../docs/ARTICLE_MAPPING.md)）
+→ **[`#09 | 装饰器模式：不动原代码，给对象层层加料`](https://mp.weixin.qq.com/s/0PmCmHqFVuTR-QoSjuD2Vw)**（见 [全系列篇目索引](../../../../../../../../../docs/ARTICLE_MAPPING.md)）
 
 ## 推荐 4 步精读顺序
 
