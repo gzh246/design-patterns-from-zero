@@ -59,9 +59,11 @@ public class NaiveConnectionPool {
                 hook.run();
             }
             // 第 3 步（灾难发生）：小明和小红各自执行一次 new，平白造出 2 个连接池、100 条连接，直接把数据库打爆！
-            instance = new NaiveConnectionPool();
+            NaiveConnectionPool created = new NaiveConnectionPool();
+            instance = created;
+            return created;
         }
-        // 第 4 步：把登记牌上指着的连接池交出去（而且后造的那个还会把先造的招牌盖掉）
+        // 第 4 步：之后再来的同学，直接领走登记牌上指着的那个连接池
         return instance;
     }
 
