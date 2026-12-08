@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.designpatterns.fromzero</groupId>
+        <artifactId>design-patterns-from-zero-parent</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>04-synthesis-labs</artifactId>
+    <name>04-synthesis-labs</name>
+    <description>#18/#21/#26/#27/番外3 综合辨析实验：双胞胎对比、四胞胎包一层、约束决定架构、过度设计反例</description>
+</project>

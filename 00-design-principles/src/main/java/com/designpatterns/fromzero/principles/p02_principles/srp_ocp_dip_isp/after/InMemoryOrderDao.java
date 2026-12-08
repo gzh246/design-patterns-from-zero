@@ -1,0 +1,28 @@
+package com.designpatterns.fromzero.principles.p02_principles.srp_ocp_dip_isp.after;
+
+import java.util.ArrayList;
+import java.util.List;
+
+/**
+ * 【内存小仓库】不依赖真数据库，直接把订单存在电脑内存里的轻巧实现。
+ * implements OrderDao 表示“签了订单仓库统一合同”，写单元测试或者本地练手时直接把它塞给 OrderService 就行！
+ */
+public class InMemoryOrderDao implements OrderDao {
+
+    // 内存里的订单小本本（List 按顺序记账）；final 贴了封条，防止这个列表引用本身被误换掉
+    private final List<String> orders = new ArrayList<>();
+
+    // 按合同把订单存进来，顺手贴上 "MEM:" 标签，一眼看出它存进了内存小仓库
+    @Override
+    public void save(String orderId) {
+        // 往内存 List 末尾追加一条记录，省去连真数据库的麻烦，跑测试飞快
+        orders.add("MEM:" + orderId);
+    }
+
+    // 按合同查出所有订单：用 List.copyOf(...) 发一份“只读复印件”，保护内存原件不被外人偷偷涂改
+    @Override
+    public List<String> findAll() {
+        // 就算调用方拿到后想 clear() 或 remove()，也会被只读复印件拦下来
+        return List.copyOf(orders);
+    }
+}

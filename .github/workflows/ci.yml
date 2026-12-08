@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  test-jdk17:
+    name: Build & Test (JDK 17)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+          cache: 'maven'
+      - name: Run default reactor tests (modules 00-05)
+        run: mvn -B test
+
+  test-jdk21:
+    name: Build & Test (JDK 21 + 06-modern-java21)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+          cache: 'maven'
+      - name: Run full tests including Java 21 module
+        run: mvn -B -Pjava21 test
+
+  check-banned-dependencies:
+    name: Verify Pure Stack (No DB/Cache/Spring/Lombok)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+          cache: 'maven'
+      - name: Check effective dependency tree for banned dependencies
+        run: |
+          mvn -B -Pjava21 dependency:list -DoutputFile=target/deps.txt -DappendOutput=true
+          if grep -iE '(mysql|postgres|com\.h2database|redis|jedis|lettuce|springframework|lombok)' target/deps.txt; then
+            echo "ERROR: Forbidden external dependency detected!"
+            exit 1
+          fi
+          echo "Pure Java + JUnit 5 stack verified."
